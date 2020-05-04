@@ -1,1 +1,1 @@
-Welcome to the portfolio wiki!
+MyPortfolio is an application that centralizes all your investments into one location. Users can track their real estate and stocks in once location and view the projection of their investment. Moreover, MyPortfolio contains many tools so that your next investment is the right investment! 
